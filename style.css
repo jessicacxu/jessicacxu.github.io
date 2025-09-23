@@ -44,12 +44,52 @@ footer {
 .social-links li {
     display: inline;
     margin: 0 10px;
+}
 
-    a {
-        color: white;
-    }
-    
-    :visited {
-        color: white;
+.social-links li a {
+    color: white;
+    text-decoration: none;
+}
+
+.social-links li a:visited {
+    color: white;
+}
+
+/* Additional sections */
+#skills, #contact {
+    padding: 20px;
+}
+
+.case-study {
+    background: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0b5fff;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background: #0847bf;
+}
+
+/* Headings spacing */
+h2, h3, h4 {
+    margin-top: 0;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    .profile-pic {
+        width: 140px;
     }
 }
