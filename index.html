@@ -1,68 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Esther's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Esther's Portfolio</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
 <body>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+            <li><a href="#skills"><i class="fa-solid fa-star"></i> Skills</a></li>
+            <li><a href="#resume"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+    </nav>
+
     <header>
         <h1>Esther Ogundele</h1> 
-        <h2>Apiring Engineer/PM</h2> 
+        <h2>Aspiring Engineer/PM</h2> 
     </header>
-
+    
     <section id="about">
         <h3>About Me</h3>
         <p>Computer Science senior at Fisk University with a passion for building impactful products. I combine user research, product sense, and technical collaboration to scope MVPs, define success metrics, and ship features that solve real user problems.</p> 
         <img src="Esther Ogundele L.headshot.jpeg" alt="photo of myself" class="profile-pic">
         <br>
-        <span>Here is a link to view my <a href="Esther Ogundele Technical Resume.pdf">resume</a>.</span>
+        <span>Here is a link to view my <a href="Esther Ogundele Technical Resume.pdf" target="_blank" rel="noopener noreferrer">resume</a>.</span>
     </section>
 
     <section id="skills">
         <h3>Skills</h3>
         <ul>
-            <li>Product discovery: user interviews, problem framing, JTBD</li>
-            <li>Roadmapping and prioritization: MVP scoping, RICE, MoSCoW</li>
+            <li>Product discovery: user interviews, problem framing</li>
+            <li>Roadmapping and prioritization: MVP scoping</li>
             <li>Analytics and metrics: defining success metrics and interpreting results</li>
-            <li>Execution: writing PRDs, acceptance criteria, and release notes</li>
             <li>Collaboration: cross‑functional with engineering, design, and stakeholders</li>
-            <li>Tools: Figma, Jira, Notion, GitHub, basic SQL and Python</li>
+            <li>Tools: Figma, Jira, GitHub, basic SQL, Java, and Python</li>
         </ul>
     </section>
 
     <section id="resume">
         <h3>Experience</h3>
-        </div>
+    
         <div class="job">
             <h4>Software Engineering Intern</h4>
-            <p>eBay (May - August 2025)</p>
+            <p class="job-date">eBay (May - August 2025)</p>
             <ul>
                 <li>Designed and built browser extension with automated SEO test reporting using Material UI and Spring Boot</li>
                 <li>Shipped frontend and backend features through rapid iterations, constant PR reviews, and team demos</li>
                 <li>Debugged and resolved system issues to improve report generation accuracy and scalability across services</li>
             </ul>
         </div>
+    
         <div class="program">
             <h4>Student</h4>
-            <p>Google Tech Exchange Program (January - April 2024)</p>
+            <p class="job-date">Google Tech Exchange Program (January - April 2024)</p>
             <ul>
                 <li>Gained applied computer science, problem-solving, and technical interviewing skills</li>
                 <li>Completed coursework, learned full-stack web development, and received mentoring from five Google engineers</li>
                 <li>Coursework included Applied Data Structures, Software Development Studio, and Careers in Tech</li>
             </ul>
-        <div class="job">
+        </div> <div class="job">
             <h4>Research Intern</h4>
-            <p>REEU Summer Internship Program (May - July 2024)</p>
+            <p class="job-date">REEU Summer Internship Program (May - July 2024)</p>
             <ul>
                 <li>Developed product strategy to detect errors in plant DNA sequencing by mapping researcher workflows and pain points</li>
                 <li>Utilized DNAStar and DNA Baser to reduce manual correction of sequencing errors by 50%</li>
                 <li>Earned Geographic Information Systems, CPR, and AI Foundry certifications</li>
             </ul>
         </div>
-
+    
         <h3>Product Case Studies</h3>
+        <div class="program case-study">
+            <h4>SEOwatcher — Automated SEO Test Reporting (May – Aug 2025)</h4>
+            <ul>
+                <li><strong>Problem</strong>: Manually testing and generating SEO reports for eBay's search pages was time-consuming and prone to errors.</li>
+                <li><strong>Approach</strong>: Developed an internal Chrome extension to fully automate the generation of SEO test reports, including UI restructuring and adding validations for data integrity.</li>
+                <li><strong>Outcome</strong>: Significantly improved accuracy, scalability, and developer usability of the SEO testing process. Wrote comprehensive unit tests to ensure long-term reliability.</li>
+                <li><strong>Role</strong>: Software Engineering Intern; responsible for feature implementation, UI design, and testing.</li>
+                <li><strong>Stack</strong>: Chrome Extension APIs, JavaScript, Material UI, Spring Boot.</li>
+            </ul>
+        </div>
+
         <div class="program case-study">
             <h4>Mood Match — Media recommendations powered by AI (Jan – Apr 2024)</h4>
             <ul>
@@ -73,13 +94,14 @@
                 <li><strong>Stack</strong>: Streamlit, Vertex AI, BigQuery.</li>
             </ul>
         </div>
+
     </section>
 
     <section id="contact">
         <h3>Contact</h3>
         <p>Interested in my work or collaborating? Reach out and I’ll respond quickly.</p>
         <p>
-            <a class="btn" href="mailto:estherogundele31@gmail.com">Email Me</a>
+            <a class="btn" href="mailto:ogundeleesther281@gmail.com">Email Me</a>
             <a class="btn" href="https://www.linkedin.com/in/esther-ogundele-47495b229">Connect on LinkedIn</a>
         </p>
     </section>

@@ -1,95 +1,261 @@
-body {
-    font-family: sans-serif;
-    margin: 0; 
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* --- CSS Variables (Root) for Easy Theming --- */
+:root {
+    --primary-color: #0d9488;   /* A rich Teal for main actions */
+    --primary-hover: #0f766e;  /* A darker Teal for hover */
+    --secondary-accent: #4338ca; /* Indigo for secondary highlights */
+    --bg-light: #f1f5f9;       /* A very light, cool Gray (almost white) */
+    --bg-card: #ffffff;        /* White for cards and sections */
+    --text-dark: #1e293b;       /* A dark Slate for body text */
+    --text-light: #e2e8f0;      /* Light Slate for dark backgrounds */
+    --border-color: #cbd5e1;    /* A light, cool Gray for borders */
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --border-radius: 8px;
 }
 
-header {
-    background-color: #f0f0f0;
-    padding: 20px;
-    text-align: center;
+/* --- Global & Body Styles --- */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* --- Typography --- */
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
 }
 
 h1 {
-    margin-bottom: 5px; 
+    font-size: 2.5rem;
 }
 
-#about {
-    padding: 20px;
+h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 2rem;
 }
 
-.profile-pic {
-    width: 200px;
-    height: auto;
-    border-radius: 50%;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
 }
 
-#resume {
-    padding: 20px;
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-.job {
-    margin-bottom: 20px;
+a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+/* --- Layout Sections --- */
+header {
+    /* --- Background Image Setup --- */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('Background-portfolio.jpeg');
+    background-size: cover;     /* Ensures the image covers the whole area */
+    background-position: center; /* Centers the image */
+    
+    /* --- Text and Layout Styling --- */
+    color: var(--text-light); /* Makes the text white and readable */
+    padding: 80px 20px;       /* Increased padding for a more dramatic look */
+    text-align: center;
+    position: relative;       /* Establishes a stacking context */
 }
 
 footer {
-    background-color: #333;
-    color: white;
+    background-color: #212529; /* A slightly softer black */
+    color: var(--text-light);
     text-align: center;
-    padding: 10px;
-}
-
-.social-links li {
-    display: inline;
-    margin: 0 10px;
-}
-
-.social-links li a {
-    color: white;
-    text-decoration: none;
-}
-
-.social-links li a:visited {
-    color: white;
-}
-
-/* Additional sections */
-#skills, #contact {
     padding: 20px;
+    margin-top: 40px;
 }
 
-.case-study {
-    background: #fafafa;
-    border: 1px solid #eee;
-    border-radius: 8px;
-    padding: 16px;
-    margin-bottom: 16px;
+/* Use a container for centered content */
+#about, #resume, #skills, #contact, #projects {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+/* --- Components --- */
+
+.profile-pic {
+    width: 180px;  /* Define a fixed width */
+    height: 180px; /* Define a fixed height, making it square */
+    object-fit: cover; /* This is the key: it crops the image to fill the square space */
+    border-radius: 50%; /* Now applied to a perfect square, creating a perfect circle */
+    display: block;
+    margin: 0 auto 20px;
+    border: 5px solid var(--primary-color);
+    box-shadow: var(--shadow);
+}
+
+/* Re-styled for cards (Projects, Jobs) */
+.job, .program, .case-study {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.job:hover, .case-study:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.job h3 {
+    margin-bottom: 0.25rem;
+    color: var(--primary-color);
+}
+
+.job h3, .program h4 { /* We can also target program headings here */
+    margin-bottom: 0.25rem;
+    color: var(--text-dark);
 }
 
 .btn {
     display: inline-block;
-    background: #0b5fff;
+    background: var(--primary-color);
     color: #fff;
-    padding: 10px 14px;
-    border-radius: 6px;
+    padding: 12px 20px;
+    border-radius: var(--border-radius);
     text-decoration: none;
+    font-weight: 600;
     margin-right: 10px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .btn:hover {
-    background: #0847bf;
+    background: var(--primary-hover);
+    text-decoration: none;
+    color: #fff;
+    transform: translateY(-2px);
 }
 
-/* Headings spacing */
-h2, h3, h4 {
-    margin-top: 0;
+.social-links ul {
+    list-style: none;
+    padding: 0;
 }
 
-/* Responsive tweaks */
-@media (max-width: 600px) {
+.social-links li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.social-links li a {
+    color: var(--text-light);
+    font-size: 1.2rem;
+}
+
+.social-links li a:hover {
+    color: var(--primary-color);
+}
+
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    h2 {
+        font-size: 1.75rem;
+    }
     .profile-pic {
-        width: 140px;
+        width: 150px;
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 16px;
+    }
+    .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+}
+
+/* --- Smooth Scrolling --- */
+html {
+    scroll-behavior: smooth;
+    /* Adds padding to the top to prevent nav bar from covering section titles */
+    scroll-padding-top: 80px; 
+}
+
+/* --- Main Navigation Bar --- */
+.main-nav {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    padding: 10px 20px;
+    position: sticky; /* Makes the nav bar stick to the top */
+    top: 0;
+    z-index: 1000; /* Ensures it stays above other content */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Arranges links horizontally */
+    justify-content: center; /* Centers the links in the bar */
+    gap: 20px; /* Adds space between the links */
+}
+
+.main-nav a {
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Space between icon and text */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.main-nav a:hover {
+    background-color: var(--bg-light);
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+/* --- Responsive Nav Bar for Mobile --- */
+@media (max-width: 480px) {
+    .main-nav {
+        padding: 5px 0;
+    }
+    
+    .main-nav ul {
+        gap: 5px;
+    }
+    
+    .main-nav a {
+        padding: 8px;
+    }
+
+    /* On very small screens, hide the text and only show the icon */
+    .main-nav a span {
+        display: none;
     }
 }
